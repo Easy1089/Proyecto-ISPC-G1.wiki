@@ -66,8 +66,23 @@ falta archivo
 
 * Etica
 
+## Rama_Euge
+* Python
+![image](https://user-images.githubusercontent.com/33188283/184250333-cb0bb2a0-4e76-419e-a1d5-a87ddf5f17ff.png)
 
+* Bases de datos 
 
+![image](https://user-images.githubusercontent.com/33188283/184250367-e1960113-be1d-449b-8db4-4af3fa25a7d1.png)
 
+* Bases de datos puntos 1 y 2 
 
+![image](https://user-images.githubusercontent.com/33188283/184250397-0fe1d544-ae84-4ac5-a8bd-4610f853c660.png)
+
+* Etica
+
+## Marto
+* Python
+* Bases de datos 
+* Bases de datos puntos 1 y 2 
+* Etica
 ### Notas a considerar

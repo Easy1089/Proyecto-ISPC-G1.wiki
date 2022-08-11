@@ -19,8 +19,12 @@
 ![image](https://user-images.githubusercontent.com/33188283/184244994-b31ebe33-f90c-4c11-80e7-209cbdd5c465.png)
 
 * Bases de datos puntos 1 y 2 
-falta archivo
+ 
+![image](https://user-images.githubusercontent.com/33188283/184250095-ac181e97-36dd-4f4d-a201-f9de602a03e7.png)
+
 * Etica
+![image](https://user-images.githubusercontent.com/33188283/184249980-b02a12ed-fe70-4a33-bcbb-f77808186f0f.png)
+
 
 ## Mateo
 * Python

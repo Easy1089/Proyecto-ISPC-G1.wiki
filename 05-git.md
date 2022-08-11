@@ -22,8 +22,18 @@
 falta archivo
 * Etica
 
+## Mateo
+* Python
+ falta archivo
 
+* Bases de datos 
+falta archivo
 
+* Bases de datos puntos 1 y 2 
+
+![image](https://user-images.githubusercontent.com/33188283/184245491-1aa6f4ef-fd3a-4208-914d-e117a43dca50.png)
+
+* Etica
 
 
 

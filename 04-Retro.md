@@ -16,3 +16,6 @@
 ###### Plan de accion 
 
 * Coordinar sesiones de discord entre los integrantes del grupo.
+
+
+

@@ -1,1 +1,17 @@
-Welcome to the Proyecto-ISPC-G1 wiki!
+<html>
+<body>
+
+# Indice
+
+
+Topic | Description
+-- | --
+[Team](./01-team)  | Descripción del grupo, repositorios, mail actualizados
+[Sprint 0](./02-Sprint0)| Resumen de lo realizado en el Sprint 0
+[Sprint 1](./03-Sprint1) | Resumen de lo realizado en el Sprint 1
+[Retro](./04-Retro)| Retrospectiva de los Sprint 0 y 1
+[Etica](./05-team)| Etica resumen de la situación planteada como ejercicio
+
+
+</body>
+</html>

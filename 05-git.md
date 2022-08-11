@@ -36,7 +36,18 @@ falta archivo
 * Etica
 
 
+## marceloapaz
+* Python
+ ![image](https://user-images.githubusercontent.com/33188283/184245944-bcc6ab24-0749-4b35-9bb3-30e55d861fdb.png)
 
+* Bases de datos 
+![image](https://user-images.githubusercontent.com/33188283/184245809-a582381d-edc6-4918-908e-6776f9a6c0f7.png)
+
+* Bases de datos puntos 1 y 2 
+
+![image](https://user-images.githubusercontent.com/33188283/184245491-1aa6f4ef-fd3a-4208-914d-e117a43dca50.png)
+
+* Etica
 
 
 

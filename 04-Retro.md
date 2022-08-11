@@ -4,7 +4,7 @@
 
 ###### Que salio bien?
 * La organizacion y distribucion de las tareas entre los integrantes del equipo.
-* La continua reorganizacion del equipo debo a que algunos integrantes no seguian con el proyecto.
+* La continua reorganizacion del equipo debido a que algunos integrantes no seguian con el proyecto.
 * Comunicacion efectiva via wsp y a traves del canal propio de Discord del grupo.
 * Alta cooperacion entre los miembros del equipo durante la realizaccion de las tareas.
 

@@ -1,0 +1,1 @@
+# Resumen de la situacion planteada en Etica.

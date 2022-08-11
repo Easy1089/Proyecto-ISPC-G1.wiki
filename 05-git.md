@@ -9,6 +9,7 @@
 * Bases de datos puntos 1 y 2 
 ![image](https://user-images.githubusercontent.com/33188283/184244238-f08bab46-bfad-4eed-9a8e-e4c40578c573.png)
 * Etica
+![image](https://user-images.githubusercontent.com/33188283/184253336-bcfb63de-8fb7-416b-96cf-fe99756ede84.png)
 
 
 ## Fernando

@@ -28,7 +28,7 @@
 
 ## Mateo
 * Python
- falta archivo
+ ![image](https://user-images.githubusercontent.com/33188283/184250573-12788f58-861d-4f14-9ad1-1449b7c99522.png)
 
 * Bases de datos 
 falta archivo
@@ -82,7 +82,18 @@ falta archivo
 
 ## Marto
 * Python
+![image](https://user-images.githubusercontent.com/33188283/184250691-55b2a8f7-db2e-4c66-a73e-b42d6532ea96.png)
+
 * Bases de datos 
+
 * Bases de datos puntos 1 y 2 
+![image](https://user-images.githubusercontent.com/33188283/184250734-1e905501-6705-4c43-bbf1-70edfb8fe4f2.png)
+
 * Etica
 ### Notas a considerar
+
+El archivo pelucanina-script.sql fue desorrallado para completar los puntos 1 y 2 del enunciado del ejercicio de Bases de datos, el mismo ha sido 
+utilizado por todos los integrantes del grupo, y a partir de el se seleccionaron los ejercicios a realizas, algunos integrantes completaron mas de un 
+ejercicio a modo de practica. 
+El master del repositorio contiene todo lo trabajado durante los sprint 0 y 1 mas el desarrollo del proyecto y la wiki que corresponden a la valoracion 2 del modulo de programacion.
+

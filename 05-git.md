@@ -49,7 +49,18 @@ falta archivo
 
 * Etica
 
+## RamaMelisa
+* Python
+ falta archivo
 
+* Bases de datos 
+![image](https://user-images.githubusercontent.com/33188283/184246178-70f53e62-5213-4815-89aa-0247716cf1f6.png)
+
+* Bases de datos puntos 1 y 2 
+
+![image](https://user-images.githubusercontent.com/33188283/184245491-1aa6f4ef-fd3a-4208-914d-e117a43dca50.png)
+
+* Etica
 
 
 

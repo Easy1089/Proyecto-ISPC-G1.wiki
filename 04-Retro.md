@@ -10,7 +10,7 @@
 
 ###### Que podemos mejorar?
 
-* Quizas se puede coordinar mas trabajo virtual a traves de discord.
+* Mayor coordinacion de trabajo virtual a traves de discord.
 
 
 ###### Plan de accion 

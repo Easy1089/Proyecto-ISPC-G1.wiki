@@ -8,7 +8,19 @@
 ![image](https://user-images.githubusercontent.com/33188283/184244125-195367fa-d11e-4e36-adbd-f94a4dbfbf95.png) 
 * Bases de datos puntos 1 y 2 
 ![image](https://user-images.githubusercontent.com/33188283/184244238-f08bab46-bfad-4eed-9a8e-e4c40578c573.png)
+* Etica
 
+
+## Fernando
+* Python
+![image](https://user-images.githubusercontent.com/33188283/184245052-f1c41a32-2214-476f-b01a-072fa97719c6.png)
+
+* Bases de datos 
+![image](https://user-images.githubusercontent.com/33188283/184244994-b31ebe33-f90c-4c11-80e7-209cbdd5c465.png)
+
+* Bases de datos puntos 1 y 2 
+falta archivo
+* Etica
 
 
 

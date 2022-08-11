@@ -1,5 +1,5 @@
 
-## Resumen de lo realizado en el Sprint 0, segun tabla Kanbam 
+## Resumen de lo realizado en el Sprint 0, segun tabla Kanban
 
 ![image](https://user-images.githubusercontent.com/33188283/184235925-29c0ec6a-3d7c-4500-8a8f-82a88f989761.png)
 
